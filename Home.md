@@ -8,20 +8,12 @@ Welcome to the main wiki!
 * `attrsrepr`
 * `get_overview`
 
-# inspector
+# inspectorgadget - done
 * `get_signature`
 * `get_size`
 
-# itertools 
-@floppydrv
-* `mark_first_last`
-* `mark_first`
-* `mark_last`
-* `sep_items`
-* `split`
-* `chunks`
 
-# matcher
+# matchor - @codeguyhdl
 * `is_pattern`
 * `match`
 * `matchs`
@@ -30,5 +22,7 @@ Welcome to the main wiki!
 # typecast
 * TBC
 
-# icutils
-* TBC
+# icutil - @floppydrv
+* `addrmap`
+* `num`
+* `slices` => bitslice
